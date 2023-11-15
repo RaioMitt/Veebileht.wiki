@@ -1,0 +1,20 @@
+# Ülesannete jaotus
+| Ülesanne                         | Vastutav | Osalised      | Ajakulu | Tähtaeg     | Toimumine / Valminud                     | Tehtud |
+| -------------------------------- | -------- | ------------- | ------- | ----------- | ---------------------------------------- | ------ |
+| Koosolekud                       | Osvald   | Kõik          | 16h     |             | 06.11, 09.11, 13.11, 20.11, 24.11, 27.11 | `/`    |
+| Plaan                            | Osvald   | Osvald        | 3h      | 06.11       | 06.11                                    | `X`    |
+| Vahearuanne                      | Osvald   | Osvald        | 1h      | 13.11       | 13.11                                    | `X`    |
+| Tähtaegadest kinnipidamine       | Kaspar   | Kõik          | 3h      | 06.11-27.11 |                                          | `/`    |
+| GitHubi repo                     | Raio     | Raio          | 1h      | 27.11       | 06.11                                    | `X`    |
+| Leht kodulehele üles             | Raio     | Raio          | 2h      | 27.11       |                                          | `0`    |
+| GitHubi-i wiki                   | Osvald   | Kõik          | 5h      | 26.11       |                                          | `/`    |
+| Lehe struktuur                   | Raio     | Raio & Osvald | 16h     | 20.11       |                                          | `/`    |
+| Lehe stiil ja skriptid           | Osvald   | Raio & Osvald | 16h     | 24.11       |                                          | `/`    |
+| Kvaliteedikontroll ja täiustused | Kaspar   | Kõik          | 8h      | 26.11       | 20.11-26.11                              | `0`    |
+| Muusika kuulamine, hindamine     | Kaspar   | Kõik          | 2h      | 09.11       | 09.11                                    | `X`    |
+| Muu sisu, arvustuste kirjutamine | Kaspar   | Kaspar        | 12h     | 19.11       |                                          | `/`    |
+| Esitlus                          | Kõik     | Kõik          | 4h      | ?           | ?                                        | `0`    |
+
+`0` - pole alustatud \
+`/` - pooleli \
+`X` - tehtud
