@@ -3,5 +3,4 @@ Tere tulemast Minecrafti muusika plaatide arvustuste lehe wikisse! Siit võib le
 # Lingid
 - [[Ülesannete jaotus]]
 - [[Teekaart (Roadmap)]]
-- [[Panustamine]]
 - [[Kasutatud materjalide viited]]
