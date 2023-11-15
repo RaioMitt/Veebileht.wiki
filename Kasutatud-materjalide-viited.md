@@ -2,7 +2,7 @@
 Siin on leitavad lehel kasutatud materjalide (pildid, videod, helifailid) viited ja nende omanikud / loojad.
 ## Pildid
 - Logo (`assets/images/logo.png`) - [[https://textstudio.com]]
-- Plaadi pildid (`assets/images/disc-*.webp`) - Mojang Studios
+- Plaadi pildid (`assets/images/disc-*.png`) - Mojang Studios
 ## Videod
 <!--
 - How2get videod meie poolt? #TODO
