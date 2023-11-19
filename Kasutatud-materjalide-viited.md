@@ -23,7 +23,7 @@ Siin on leitavad lehel kasutatud materjalide (pildid, videod, helifailid) viited
 -->
 - Muusika plaatide lood (`assets/audio/*.mp3`) - Mojang Studios
 ## Kasutatud kirjandus
-<!--
 - https://minecraft.fandom.com/wiki/Music_Disc#History
--->
 - https://www.youtube.com/watch?v=OmtduGxA9jM
+- https://en.wikipedia.org/wiki/C418
+- https://en.wikipedia.org/wiki/Minecraft
