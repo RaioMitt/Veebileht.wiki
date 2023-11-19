@@ -11,8 +11,8 @@ Siin on leitavad lehel kasutatud materjalide (pildid, videod, helifailid) viited
 - [Daniel "C418" Rosenfeldi pilt](https://yt3.googleusercontent.com/ytc/APkrFKaFbqDAwqJ9tkGfJDAUfB6lwcxmMxt0n2d6vfZl2Q=s900-c-k-c0x00ffffff-no-rj)
 - [Minecrafti C418 plaadid (illustreeriv pilt)](https://staticg.sportskeeda.com/editor/2021/05/9eb17-16208826458041-800.jpg)
 - [Lena Raineist pilt](https://upload.wikimedia.org/wikipedia/commons/f/f2/Lena_Raine.jpg)
-- [Samuel Åbergist pilt](https://media.licdn.com/dms/image/C4E03AQEyovGKLg5s3w/profile-displayphoto-shrink_800_800/0/1611687252122?e=2147483647&v=beta&t=EHCfgir8IPpfs5nh81UOY8icUG0ZubhjG0DAakbN420)
-- [Aaron Cherofist pilt](https://i.scdn.co/image/ab6761610000e5eb0f63cfd52266766191f3b407)
+- [Samuel Åbergist pilt](https://minecraft.fandom.com/wiki/Samuel_%C3%85berg)
+- [Aaron Cherofist pilt](https://i.scdn.co/image/ab6761610000e5eb0f63cfd52266766191f3b407) - saadud tema Spotify lehelt
 ## Videod
 <!--
 - How2get videod meie poolt? #TODO
