@@ -8,7 +8,7 @@ Siin on leitavad lehel kasutatud materjalide (pildid, videod, helifailid) viited
 - [Minecraft Link-i skin](https://minecraft.novaskin.me/skin/2094054/link-zelda)
 - [Jukebox](https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/ee/Jukebox_JE2_BE2.png/revision/latest?cb=20201202075007)
 - [Mojangi logo](https://1000logos.net/wp-content/uploads/2021/12/Mojang-Logo-2013.png)
-- [Daniel "C418" Rosenfeldi pilt](https://yt3.googleusercontent.com/ytc/APkrFKaFbqDAwqJ9tkGfJDAUfB6lwcxmMxt0n2d6vfZl2Q=s900-c-k-c0x00ffffff-no-rj)
+- [Daniel "C418" Rosenfeldi pilt](https://yt3.googleusercontent.com/ytc/APkrFKaFbqDAwqJ9tkGfJDAUfB6lwcxmMxt0n2d6vfZl2Q=s900-c-k-c0x00ffffff-no-rj) - saadud tema youtube'i kanalilt 
 - [Minecrafti C418 plaadid (illustreeriv pilt)](https://staticg.sportskeeda.com/editor/2021/05/9eb17-16208826458041-800.jpg)
 - [Lena Raineist pilt](https://upload.wikimedia.org/wikipedia/commons/f/f2/Lena_Raine.jpg) - https://en.wikipedia.org/wiki/Lena_Raine
 - [Samuel Åbergist pilt](https://minecraft.fandom.com/wiki/Samuel_%C3%85berg)
