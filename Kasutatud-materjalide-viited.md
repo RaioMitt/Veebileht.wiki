@@ -15,7 +15,7 @@ Siin on leitavad lehel kasutatud materjalide (pildid, videod, helifailid) viited
 - [Aaron Cherofist pilt](https://i.scdn.co/image/ab6761610000e5eb0f63cfd52266766191f3b407) - saadud tema Spotify lehelt
 ## Videod
 - Disk_cleanup_cut.mp4 - Kaspar Aedniku kogust
-- [sussy_gravel.mp4](https://github.com/RaioMitt/Veebileht/blob/main/assets/Videod/sussy_gravel.mp4) - Kaspar Aedniku kogust
+- sussy_gravel.mp4 - Kaspar Aedniku kogust
 - [kohad.gif](https://github.com/RaioMitt/Veebileht/blob/main/assets/Videod/kohad.gif?raw=true) - Kaspar Aedniku kogust
 ## Helifailid
 <!--
