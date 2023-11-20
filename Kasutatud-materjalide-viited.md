@@ -13,6 +13,7 @@ Siin on leitavad lehel kasutatud materjalide (pildid, videod, helifailid) viited
 - [Lena Raineist pilt](https://upload.wikimedia.org/wikipedia/commons/f/f2/Lena_Raine.jpg) - https://en.wikipedia.org/wiki/Lena_Raine
 - [Samuel Åbergist pilt](https://minecraft.fandom.com/wiki/Samuel_%C3%85berg)
 - [Aaron Cherofist pilt](https://i.scdn.co/image/ab6761610000e5eb0f63cfd52266766191f3b407) - saadud tema Spotify lehelt
+- [Muusikaplaadi "5" koostamise retsept Minecraftis](https://github.com/RaioMitt/Veebileht/blob/main/assets/images/crafting5.png?raw=true) - Kaspar Aedniku kogust
 ## Videod
 - Disk_cleanup_cut.mp4 - Kaspar Aedniku kogust
 - sussy_gravel.mp4 - Kaspar Aedniku kogust
