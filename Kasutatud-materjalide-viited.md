@@ -16,7 +16,7 @@ Siin on leitavad lehel kasutatud materjalide (pildid, videod, helifailid) viited
 ## Videod
 - Disk_cleanup_cut.mp4 - Kaspar Aedniku kogust
 - sussy_gravel.mp4 - Kaspar Aedniku kogust
-- [kohad.gif]() - Kaspar Aedniku kogust
+- [kohad.gif](https://github.com/RaioMitt/Veebileht/blob/main/assets/Videod/kohad.gif?raw=true) - Kaspar Aedniku kogust
 ## Helifailid
 <!--
 - Muusika plaatide lood (kogukond jms) #TODO
