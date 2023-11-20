@@ -14,9 +14,9 @@ Siin on leitavad lehel kasutatud materjalide (pildid, videod, helifailid) viited
 - [Samuel Åbergist pilt](https://minecraft.fandom.com/wiki/Samuel_%C3%85berg)
 - [Aaron Cherofist pilt](https://i.scdn.co/image/ab6761610000e5eb0f63cfd52266766191f3b407) - saadud tema Spotify lehelt
 ## Videod
-<!--
-- How2get videod meie poolt? #TODO
--->
+- Disk_cleanup_cut.mp4 - Kaspar Aedniku kogust
+- sussy_gravel.mp4 - Kaspar Aedniku kogust
+- [kohad.gif]() - Kaspar Aedniku kogust
 ## Helifailid
 <!--
 - Muusika plaatide lood (kogukond jms) #TODO
