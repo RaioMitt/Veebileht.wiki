@@ -10,9 +10,9 @@
 | GitHubi-i wiki                   | Osvald   | Kõik          | 5h      | 26.11       |                                          | `/`    |
 | Lehe struktuur                   | Raio     | Raio & Osvald | 16h     | 20.11       |                                          | `X`    |
 | Lehe stiil ja skriptid           | Osvald   | Raio & Osvald | 30h     | 24.11       |                                          | `/`    |
-| Kvaliteedikontroll ja täiustused | Kaspar   | Kõik          | 8h      | 26.11       | 20.11-26.11                              | `0`    |
+| Kvaliteedikontroll ja täiustused | Kaspar   | Kõik          | 8h      | 26.11       | 20.11-03.12                              | `/`    |
 | Muusika kuulamine, hindamine     | Kaspar   | Kõik          | 2h      | 09.11       | 09.11                                    | `X`    |
-| Muu sisu, arvustuste kirjutamine | Kaspar   | Kaspar        | 12h     | 19.11       |                                          | `/`    |
+| Muu sisu, arvustuste kirjutamine | Kaspar   | Kaspar        | 12h     | 19.11       |                                          | `X`    |
 | Esitlus                          | Kõik     | Kõik          | 4h      | ?           | ?                                        | `0`    |
 
 `0` - pole alustatud \
