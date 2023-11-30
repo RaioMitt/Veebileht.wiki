@@ -4,3 +4,4 @@ Tere tulemast Minecrafti muusika plaatide arvustuste lehe wikisse! Siit võib le
 - [[Ülesannete jaotus]]
 - [[Teekaart (Roadmap)]]
 - [[Kasutatud materjalide viited]]
+- [GitHub Pages link](https://raiomitt.github.io/Veebileht/)
