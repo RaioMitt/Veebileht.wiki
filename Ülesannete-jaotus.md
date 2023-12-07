@@ -13,8 +13,9 @@
 | Kvaliteedikontroll ja täiustused | Kaspar   | Kõik          | 8h      | 26.11       | 20.11-03.12                              | `X`    |
 | Muusika kuulamine, hindamine     | Kaspar   | Kõik          | 2h      | 09.11       | 09.11                                    | `X`    |
 | Muu sisu, arvustuste kirjutamine | Kaspar   | Kaspar        | 12h     | 19.11       |                                          | `X`    |
-| Esitlus                          | Kõik     | Kõik          | 4h      | 12.12       | 12.12                                    | `X`    |
+| Esitlus                          | Kõik     | Kõik          | -      | 12.12       | 12.12                                    | `-`    |
 
 `0` - pole alustatud \
 `/` - pooleli \
-`X` - tehtud
+`X` - tehtud \
+`-` - ei kehti
